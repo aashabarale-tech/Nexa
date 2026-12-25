@@ -1,0 +1,19 @@
+name: nexa
+description: Nexa local-first assistant app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.3.0
+  image_picker: ^1.1.2
+  file_picker: ^8.1.4
+  share_plus: ^10.0.2
+  shared_preferences: ^2.3.2
+
+flutter:
+  uses-material-design: true
